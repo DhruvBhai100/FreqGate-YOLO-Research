@@ -1,0 +1,15 @@
+# Large model files (don't push to GitHub)
+models/*.pt
+results/*/weights/*.pt
+
+# Python
+__pycache__/
+*.pyc
+
+# Results (keep structure, exclude large files)
+results/*/train_batch*.jpg
+results/*/val_batch*.jpg
+
+# Data
+data/
+datasets/

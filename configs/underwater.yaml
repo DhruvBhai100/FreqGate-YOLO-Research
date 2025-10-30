@@ -1,0 +1,8 @@
+# cfg/data/underwater.yaml
+path: /home/dhruv_gupta/FA-SOAM-YOLO/data/underwater
+train: images/train
+val: images/val
+test: images/test
+
+nc: 2  # number of classes
+names: ['echinus', 'starfish']
